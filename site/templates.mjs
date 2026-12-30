@@ -11,7 +11,12 @@ const byKey = Object.fromEntries(services.map((s) => [s.key, s]));
 
 const pic = (c, m, sizes, { lazy = true, cls = '' } = {}) => `<picture class="ph ${cls}"><source type="image/avif" srcset="${c.a(`img/${m.photo}-320.avif`)} 320w, ${c.a(`img/${m.photo}-640.avif`)} 640w" sizes="${sizes}"><img src="${c.a(`img/${m.photo}-640.webp`)}" srcset="${c.a(`img/${m.photo}-320.webp`)} 320w, ${c.a(`img/${m.photo}-640.webp`)} 640w" sizes="${sizes}" width="640" height="606" alt="${esc(m.name)}" style="object-position:${PHOTO_POS[m.id]}"${lazy ? ' loading="lazy"' : ''} decoding="async"></picture>`;
 
-const dawn = (cls = '') => `<div class="dawn ${cls}" aria-hidden="true"><div class="dawn-sky"><i class="dawn-arc a3"></i><i class="dawn-arc a2"></i><i class="dawn-arc a1"></i><i class="dawn-glow"></i><i class="dawn-sun"></i></div><i class="dawn-line"></i><i class="dawn-refl"></i><i class="grain"></i></div>`;
+// 写真の背景。写真は旧サイトと同じ会社案内由来のもの（assets/img/src → tools/images.mjs で書き出し）。
+const PHOTO_SIZE = { dawn: [1952, 806], city: [1672, 941] };
+const photo = (c, key, cls = '', { eager = false } = {}) => {
+  const [w, h] = PHOTO_SIZE[key] || [1862, 845];
+  return `<div class="pb ${cls}" aria-hidden="true"><div class="pb-f"><picture><source type="image/avif" srcset="${c.a(`img/photo-${key}.avif`)}"><img src="${c.a(`img/photo-${key}.webp`)}" width="${w}" height="${h}" alt=""${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></picture><i class="pb-shade"></i><i class="grain"></i></div></div>`;
+};
 
 function head(c, p) {
   const title = p.title ? `${p.title}｜${SITE.name}` : SITE.name;
@@ -79,7 +84,7 @@ function footer(c) {
 }
 
 const invite = (c, { h = 'h2' } = {}) => `<section class="inv" id="contact" data-tone="dark">
-${dawn('dawn-inv')}
+${photo(c, 'dawn', 'pb-inv')}
 <div class="wrap inv-in">
 <p class="inv-en caps" data-rv>${esc(invitation.en)}</p>
 <${h} class="inv-h m" data-rv="lines">${lines(invitation.h)}</${h}>
@@ -91,8 +96,8 @@ ${dawn('dawn-inv')}
 </div>
 </section>`;
 
-const pageHero = (c, { crumbs, h1, lead = '', extra = '', big = '' }) => `<section class="ph-hero" data-tone="dark">
-${dawn('dawn-page')}
+const pageHero = (c, { crumbs, h1, lead = '', extra = '', big = '', bg = 'city' }) => `<section class="ph-hero" data-tone="dark">
+${photo(c, bg, bg === 'city' ? 'pb-city' : '', { eager: true })}
 <div class="wrap ph-in">
 ${crumbs ? `<nav class="crumb" aria-label="パンくず"><ol>${crumbs.map(([n, to], i) => (i < crumbs.length - 1 ? `<li><a href="${c.l(to)}">${esc(n)}</a></li>` : `<li aria-current="page">${esc(n)}</li>`)).join('')}</ol></nav>` : ''}
 ${big ? `<p class="ph-big" aria-hidden="true">${big}</p>` : ''}
@@ -119,7 +124,7 @@ export function homePage(c) {
   const p = { path: '', title: '', tone: 'dark', cls: 'is-home', inlineScript: HASH_REDIRECT.replace('EXPLICIT', c.explicit ? '1' : '0') };
   const partners = members.filter((m) => m.partner);
   const main = `<section class="hero" id="top" data-tone="dark">
-${dawn('dawn-hero')}
+${photo(c, 'dawn', 'pb-hero', { eager: true })}
 <div class="wrap hero-in">
 <p class="hero-k"><i></i><span>${esc(home.kicker)}</span></p>
 <h1 class="hero-h m">${lines(home.h1)}</h1>
@@ -142,6 +147,7 @@ ${dawn('dawn-hero')}
 </section>
 
 <section class="sv" id="services" data-tone="dark">
+${photo(c, 'city', 'pb-sv')}
 <p class="bigword" aria-hidden="true">Services</p>
 <div class="wrap sv-in">
 <div class="sv-l">
@@ -155,15 +161,9 @@ ${services.map((s) => `<li data-rv><a href="${c.l(`services/${s.slug}/`)}" style
 </div>
 </section>
 
-<section class="dw" id="why" data-tone="dark">
-<div class="dw-sky" aria-hidden="true"><i class="dw-arc a3"></i><i class="dw-arc a2"></i><i class="dw-arc a1"></i><i class="dw-glow"></i><i class="dw-sun"></i><i class="grain"></i></div>
-<div class="wrap dw-in">
-<h2 class="h2 m" data-rv="lines">${lines([home.why.h2])}</h2>
-<p class="dw-intro m" data-rv>${units(home.why.intro)}</p>
-</div>
-</section>
-<section class="wy" data-tone="light">
+<section class="wy" id="why" data-tone="light">
 <div class="wrap">
+<div class="wy-top"><h2 class="h2 m" data-rv="lines">${lines([home.why.h2])}</h2><p class="wy-intro m" data-rv>${units(home.why.intro)}</p></div>
 <ol class="wy-list">
 ${home.why.items.map((it, i) => `<li data-rv><span class="wy-no m" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><h3 class="wy-t m">${units(it.title)}</h3><p>${esc(it.text)}</p></li>`).join('\n')}
 </ol>
@@ -237,7 +237,7 @@ export function serviceDetailPage(c, s) {
   const summary = s.keep.reduce((t, k) => t.replace(esc(k), `<span class="u">${esc(k)}</span>`), esc(s.summary));
   const others = services.filter((o) => o.key !== s.key);
   const main = `<section class="sd-hero" data-tone="dark">
-${dawn('dawn-page')}
+${photo(c, s.key, 'pb-side', { eager: true })}
 <div class="wrap sd-hero-in">
 <nav class="crumb" aria-label="パンくず"><ol><li><a href="${c.l('')}">${d.crumbTop}</a></li><li><a href="${c.l('services/')}">${d.crumbServices}</a></li><li aria-current="page">${s.no}</li></ol></nav>
 <p class="sd-no m" aria-hidden="true"><span>${s.no}</span><i></i><span class="sd-of">06</span></p>
@@ -313,7 +313,7 @@ export function companyPage(c) {
   const co = company;
   const p = { path: 'company/', title: co.h1, tone: 'dark', description: co.lead, crumbs: [['トップ', ''], [co.h1, 'company/']] };
   const partners = members.filter((m) => m.partner);
-  const main = `${pageHero(c, { crumbs: p.crumbs, h1: [[co.h1]], lead: esc(co.lead) })}
+  const main = `${pageHero(c, { crumbs: p.crumbs, h1: [[co.h1]], lead: esc(co.lead), bg: 'dawn' })}
 <section class="cp" data-tone="light">
 <div class="wrap cp-in">
 <h2 class="lab lab-navy" data-rv><i></i>${co.profileH}</h2>
@@ -321,7 +321,6 @@ export function companyPage(c) {
 </div>
 </section>
 <section class="pv" data-tone="dark">
-${dawn('dawn-pv')}
 <div class="wrap pv-in">
 <h2 class="lab" data-rv><i></i>${co.philosophyH}</h2>
 <p class="st-h m" data-st>${home.philosophy.lines.map((l) => `<span class="st-l">${units(l)}</span>`).join('')}</p>
@@ -345,7 +344,7 @@ export function contactPage(c) {
   const ct = contact;
   const p = { path: 'contact/', title: 'お問い合わせ', tone: 'dark', crumbs: [['トップ', ''], ['お問い合わせ', 'contact/']], description: `${invitation.copy[1]}${ct.composeNote}` };
   const main = `<section class="inv inv-page" data-tone="dark">
-${dawn('dawn-inv')}
+${photo(c, 'city', 'pb-inv pb-city', { eager: true })}
 <div class="wrap inv-in">
 <nav class="crumb" aria-label="パンくず"><ol><li><a href="${c.l('')}">トップ</a></li><li aria-current="page">お問い合わせ</li></ol></nav>
 <p class="inv-en caps">${esc(invitation.en)}</p>
@@ -389,7 +388,7 @@ export function careersPage(c) {
   const cr = careers;
   const mail = `mailto:${SITE.email}?subject=${encodeURIComponent(cr.mailSubject)}`;
   const p = { path: 'careers/', title: '採用情報', tone: 'dark', crumbs: [['トップ', ''], ['採用情報', 'careers/']], description: cr.description };
-  const main = `${pageHero(c, { crumbs: p.crumbs, h1: cr.h1.map((l) => [l]), lead: cr.lead.map((l) => `<span>${esc(l)}</span>`).join(''), extra: `<a class="tl tl-gold" href="#work" data-rv><span>${cr.toWork}</span>${arrow('d')}</a>` })}
+  const main = `${pageHero(c, { crumbs: p.crumbs, h1: cr.h1.map((l) => [l]), lead: cr.lead.map((l) => `<span>${esc(l)}</span>`).join(''), extra: `<a class="tl tl-gold" href="#work" data-rv><span>${cr.toWork}</span>${arrow('d')}</a>`, bg: 'dawn' })}
 <nav class="sub" aria-label="採用ページ" data-tone="light"><div class="wrap sub-in"><div class="sub-l"><a href="#work">${cr.nav[0]}</a><a href="#people">${cr.nav[1]}</a></div><a class="sub-c" href="#contact">${cr.nav[2]}${arrow('d')}</a></div></nav>
 <section class="jb" id="work" data-tone="light">
 <div class="wrap jb-in">
@@ -404,7 +403,7 @@ export function careersPage(c) {
 </div>
 </section>
 <section class="inv" id="contact" data-tone="dark">
-${dawn('dawn-inv')}
+${photo(c, 'dawn', 'pb-inv')}
 <div class="wrap inv-in">
 <h2 class="inv-h m" data-rv="lines">${lines([[cr.contactH]])}</h2>
 <p class="inv-copy" data-rv><span>${cr.contactText}</span></p>

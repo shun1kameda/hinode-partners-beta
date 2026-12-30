@@ -10,7 +10,6 @@ const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const hd = $('.hd');
 const tones = $$('[data-tone]').filter((el) => el !== hd);
 const hero = $('.hero');
-const dw = $('.dw-sky');
 const stLines = $$('[data-st]').map((el) => ({ el, lines: $$('.st-l', el) }));
 const subLinks = $$('.sub-l a[href^="#"]').map((a) => ({ a, t: document.getElementById(a.hash.slice(1)) })).filter((x) => x.t);
 let lastY = scrollY, ticking = false;
@@ -31,7 +30,6 @@ function frame() {
   lastY = y;
   if (!reduce) {
     if (hero) hero.style.setProperty('--hp', clamp(y / hero.offsetHeight).toFixed(3));
-    if (dw) { const r = dw.getBoundingClientRect(); dw.style.setProperty('--p', clamp((vh - r.top) / (r.height + vh * 0.25)).toFixed(3)); }
     for (const { lines } of stLines) for (const l of lines) { const r = l.getBoundingClientRect(); l.style.setProperty('--o', (0.22 + 0.78 * clamp((vh * 0.86 - r.top) / (vh * 0.3))).toFixed(3)); }
   }
   let on = null;
@@ -150,19 +148,4 @@ if (composer) {
       catch (e) { cs.textContent = `メールアドレスを選択してコピーしてください：${email}`; }
     });
   }
-}
-
-/* ---------- 冒頭の光がポインターにわずかに応える（マウスのある画面だけ） ---------- */
-if (hero && !reduce && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  const dawn = $('.dawn', hero);
-  let tx = 0, ty = 0, cx = 0, cy = 0, run = false;
-  const step = () => {
-    cx += (tx - cx) * 0.06; cy += (ty - cy) * 0.06;
-    dawn.style.setProperty('--px', cx.toFixed(4)); dawn.style.setProperty('--py', cy.toFixed(4));
-    if (Math.abs(tx - cx) + Math.abs(ty - cy) > 0.001) requestAnimationFrame(step); else run = false;
-  };
-  hero.addEventListener('pointermove', (e) => {
-    tx = e.clientX / innerWidth - 0.5; ty = e.clientY / innerHeight - 0.5;
-    if (!run) { run = true; requestAnimationFrame(step); }
-  });
 }
