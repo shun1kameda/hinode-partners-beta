@@ -1,0 +1,1135 @@
+{
+ "services": [
+  {
+   "route": "senryaku",
+   "eyebrow": "SERVICE 01 / 06",
+   "title_lines": [
+    "事業戦略・M&A戦略",
+    "新規事業"
+   ],
+   "h1_text": "事業戦略・M&A戦略新規事業",
+   "page_title": "事業戦略・M&A戦略・新規事業｜日の出パートナーズ株式会社",
+   "hero_img": "assets/media/senryaku-hd-20261015.webp",
+   "contact_href": "#contact/topic-senryaku",
+   "contact_label": "この領域について相談する ↗",
+   "scope_h2": "支援内容 OUR SUPPORT",
+   "summary": "成長戦略、M&A戦略、新規事業構想、事業計画策定、企業の持続的な成長に向けた意思決定と実行を支援します。",
+   "keep": [],
+   "themes": [],
+   "team_h2": "関連する専門家 PROFESSIONALS",
+   "team_lead": "",
+   "experts": [
+    "furukawa",
+    "kiyama"
+   ],
+   "team_notes": [],
+   "team_link": "専門領域から主要メンバーを見る ↗",
+   "other_h2": "他のサービス領域 RELATED SERVICES",
+   "other": [
+    {
+     "route": "ma",
+     "text": "02M&A実行・事業再生・PMI・組織再編↗"
+    },
+    {
+     "route": "global",
+     "text": "03海外進出・JV設立支援↗"
+    },
+    {
+     "route": "kanri",
+     "text": "04事業ポートフォリオ・資本コスト経営・FP&A↗"
+    },
+    {
+     "route": "kaikei",
+     "text": "05IPO・決算・ガバナンス高度化↗"
+    },
+    {
+     "route": "dx",
+     "text": "06IT・DX・組織・業務改革↗"
+    },
+    {
+     "route": "service",
+     "text": "サービス一覧を見る →"
+    }
+   ],
+   "sections": [
+    "service-editorial",
+    "detail-nav",
+    "scope",
+    "team",
+    "other-services",
+    "contact"
+   ]
+  },
+  {
+   "route": "ma",
+   "eyebrow": "SERVICE 02 / 06",
+   "title_lines": [
+    "M&A実行・事業再生",
+    "PMI・組織再編"
+   ],
+   "h1_text": "M&A実行・事業再生PMI・組織再編",
+   "page_title": "M&A実行・事業再生・PMI・組織再編｜日の出パートナーズ株式会社",
+   "hero_img": "assets/media/ma-hd-20261015.webp",
+   "contact_href": "#contact/topic-ma",
+   "contact_label": "この領域について相談する ↗",
+   "scope_h2": "支援内容 OUR SUPPORT",
+   "summary": "FA、DD、企業価値評価、ディール実行、事業再生、カーブアウト、PMI、統合・再編まで、M&Aに関するプロセスを一貫して支援します。",
+   "keep": [
+    "統合・再編"
+   ],
+   "themes": [
+    {
+     "id": "ma-support",
+     "title": "M&A一気通貫支援",
+     "caption": "",
+     "desc": "戦略立案からFA、デューデリジェンス、バリュエーション、PMIまで一貫して支援し、M&Aの成功を実現します。",
+     "img": null
+    },
+    {
+     "id": "reorganization",
+     "title": "組織再編",
+     "caption": "",
+     "desc": "事業ポートフォリオの最適化、グループ再編、持株会社化など、戦略的な組織再編を支援します。",
+     "img": "assets/media/kanri-hd-20261015.webp"
+    },
+    {
+     "id": "turnaround",
+     "title": "事業再生",
+     "caption": "",
+     "desc": "事業・財務の実態分析から再生計画の策定・実行まで、企業の再生と持続的成長を支援します。",
+     "img": "assets/media/senryaku-hd-20261015.webp"
+    }
+   ],
+   "team_h2": "関連する専門家 PROFESSIONALS",
+   "team_lead": "案件の内容・必要な専門性に応じて、適切なプロフェッショナルでチームを組成します。",
+   "experts": [
+    "furukawa",
+    "kiyama",
+    "ono",
+    "kameda",
+    "mutoh"
+   ],
+   "team_notes": [
+    {
+     "class": "note",
+     "text": "税務・法務に関する事項は、必要に応じて外部専門家と連携します。税務・法務業務のご契約は、お客様と各専門家との間で直接締結いただきます。"
+    }
+   ],
+   "team_link": "専門領域から主要メンバーを見る ↗",
+   "other_h2": "他のサービス領域 RELATED SERVICES",
+   "other": [
+    {
+     "route": "senryaku",
+     "text": "01事業戦略・M&A戦略・新規事業↗"
+    },
+    {
+     "route": "global",
+     "text": "03海外進出・JV設立支援↗"
+    },
+    {
+     "route": "kanri",
+     "text": "04事業ポートフォリオ・資本コスト経営・FP&A↗"
+    },
+    {
+     "route": "kaikei",
+     "text": "05IPO・決算・ガバナンス高度化↗"
+    },
+    {
+     "route": "dx",
+     "text": "06IT・DX・組織・業務改革↗"
+    },
+    {
+     "route": "service",
+     "text": "サービス一覧を見る →"
+    }
+   ],
+   "sections": [
+    "service-editorial",
+    "detail-nav",
+    "scope",
+    "team",
+    "other-services",
+    "contact"
+   ]
+  },
+  {
+   "route": "global",
+   "eyebrow": "SERVICE 03 / 06",
+   "title_lines": [
+    "海外進出",
+    "JV設立支援"
+   ],
+   "h1_text": "海外進出JV設立支援",
+   "page_title": "海外進出・JV設立支援｜日の出パートナーズ株式会社",
+   "hero_img": "assets/media/global-hd-20261015.webp",
+   "contact_href": "#contact/topic-global",
+   "contact_label": "この領域について相談する ↗",
+   "scope_h2": "支援内容 OUR SUPPORT",
+   "summary": "市場調査、事業構想、パートナー探索・交渉、投資・JV設計、契約、ガバナンス、実行・PMIまで、海外展開を力強くサポートします。",
+   "keep": [
+    "投資・JV設計",
+    "実行・PMI"
+   ],
+   "themes": [],
+   "team_h2": "関連する専門家 PROFESSIONALS",
+   "team_lead": "案件の内容・必要な専門性に応じて、適切なプロフェッショナルでチームを組成します。",
+   "experts": [
+    "kiyama"
+   ],
+   "team_notes": [
+    {
+     "class": "note",
+     "text": "税務・法務に関する事項は、必要に応じて外部専門家と連携します。税務・法務業務のご契約は、お客様と各専門家との間で直接締結いただきます。"
+    }
+   ],
+   "team_link": "専門領域から主要メンバーを見る ↗",
+   "other_h2": "他のサービス領域 RELATED SERVICES",
+   "other": [
+    {
+     "route": "senryaku",
+     "text": "01事業戦略・M&A戦略・新規事業↗"
+    },
+    {
+     "route": "ma",
+     "text": "02M&A実行・事業再生・PMI・組織再編↗"
+    },
+    {
+     "route": "kanri",
+     "text": "04事業ポートフォリオ・資本コスト経営・FP&A↗"
+    },
+    {
+     "route": "kaikei",
+     "text": "05IPO・決算・ガバナンス高度化↗"
+    },
+    {
+     "route": "dx",
+     "text": "06IT・DX・組織・業務改革↗"
+    },
+    {
+     "route": "service",
+     "text": "サービス一覧を見る →"
+    }
+   ],
+   "sections": [
+    "service-editorial",
+    "detail-nav",
+    "scope",
+    "team",
+    "other-services",
+    "contact"
+   ]
+  },
+  {
+   "route": "kanri",
+   "eyebrow": "SERVICE 04 / 06",
+   "title_lines": [
+    "事業ポートフォリオ",
+    "資本コスト経営・FP&A"
+   ],
+   "h1_text": "事業ポートフォリオ資本コスト経営・FP&A",
+   "page_title": "事業ポートフォリオ・資本コスト経営・FP&A｜日の出パートナーズ株式会社",
+   "hero_img": "assets/media/kanri-hd-20261015.webp",
+   "contact_href": "#contact/topic-kanri",
+   "contact_label": "この領域について相談する ↗",
+   "scope_h2": "支援内容 OUR SUPPORT",
+   "summary": "ROIC経営、事業ポートフォリオ構築、資本配分、経営計画・予算・業績管理等を通じ、企業価値向上に向けた経営の仕組みを実現します。",
+   "keep": [],
+   "themes": [],
+   "team_h2": "関連する専門家 PROFESSIONALS",
+   "team_lead": "",
+   "experts": [
+    "kiyama",
+    "ono",
+    "kameda"
+   ],
+   "team_notes": [],
+   "team_link": "専門領域から主要メンバーを見る ↗",
+   "other_h2": "他のサービス領域 RELATED SERVICES",
+   "other": [
+    {
+     "route": "senryaku",
+     "text": "01事業戦略・M&A戦略・新規事業↗"
+    },
+    {
+     "route": "ma",
+     "text": "02M&A実行・事業再生・PMI・組織再編↗"
+    },
+    {
+     "route": "global",
+     "text": "03海外進出・JV設立支援↗"
+    },
+    {
+     "route": "kaikei",
+     "text": "05IPO・決算・ガバナンス高度化↗"
+    },
+    {
+     "route": "dx",
+     "text": "06IT・DX・組織・業務改革↗"
+    },
+    {
+     "route": "service",
+     "text": "サービス一覧を見る →"
+    }
+   ],
+   "sections": [
+    "service-editorial",
+    "detail-nav",
+    "scope",
+    "team",
+    "other-services",
+    "contact"
+   ]
+  },
+  {
+   "route": "kaikei",
+   "eyebrow": "SERVICE 05 / 06",
+   "title_lines": [
+    "IPO・決算",
+    "ガバナンス高度化"
+   ],
+   "h1_text": "IPO・決算ガバナンス高度化",
+   "page_title": "IPO・決算・ガバナンス高度化｜日の出パートナーズ株式会社",
+   "hero_img": "assets/media/kaikei-hd-20261015.webp",
+   "contact_href": "#contact/topic-kaikei",
+   "contact_label": "この領域について相談する ↗",
+   "scope_h2": "支援内容 OUR SUPPORT",
+   "summary": "IPO準備、決算・開示対応、内部統制、会計方針の整理、会計不正調査・フォレンジック、海外拠点対応など、企業の信頼性を高める取組みを支援します。",
+   "keep": [
+    "会計方針"
+   ],
+   "themes": [
+    {
+     "id": "restatement",
+     "title": "訂正決算支援",
+     "caption": "",
+     "desc": "過年度の決算訂正対応や開示体制の整備など、再発防止を含めた実務的な支援を行います。",
+     "img": null
+    },
+    {
+     "id": "forensic",
+     "title": "不正調査（フォレンジック）",
+     "caption": "",
+     "desc": "不正の事実解明、原因分析、再発防止策の策定まで、専門的な調査・分析を実施します。",
+     "img": "assets/media/dx-hd-20261015.webp"
+    }
+   ],
+   "team_h2": "関連する専門家 PROFESSIONALS",
+   "team_lead": "",
+   "experts": [
+    "furukawa",
+    "kiyama",
+    "kameda",
+    "mutoh"
+   ],
+   "team_notes": [],
+   "team_link": "専門領域から主要メンバーを見る ↗",
+   "other_h2": "他のサービス領域 RELATED SERVICES",
+   "other": [
+    {
+     "route": "senryaku",
+     "text": "01事業戦略・M&A戦略・新規事業↗"
+    },
+    {
+     "route": "ma",
+     "text": "02M&A実行・事業再生・PMI・組織再編↗"
+    },
+    {
+     "route": "global",
+     "text": "03海外進出・JV設立支援↗"
+    },
+    {
+     "route": "kanri",
+     "text": "04事業ポートフォリオ・資本コスト経営・FP&A↗"
+    },
+    {
+     "route": "dx",
+     "text": "06IT・DX・組織・業務改革↗"
+    },
+    {
+     "route": "service",
+     "text": "サービス一覧を見る →"
+    }
+   ],
+   "sections": [
+    "service-editorial",
+    "detail-nav",
+    "scope",
+    "team",
+    "other-services",
+    "contact"
+   ]
+  },
+  {
+   "route": "dx",
+   "eyebrow": "SERVICE 06 / 06",
+   "title_lines": [
+    "IT・DX",
+    "組織・業務改革"
+   ],
+   "h1_text": "IT・DX組織・業務改革",
+   "page_title": "IT・DX・組織・業務改革｜日の出パートナーズ株式会社",
+   "hero_img": "assets/media/dx-hd-20261015.webp",
+   "contact_href": "#contact/topic-dx",
+   "contact_label": "この領域について相談する ↗",
+   "scope_h2": "支援内容 OUR SUPPORT",
+   "summary": "IT戦略、システム構想、AI・データ活用、業務改革、組織・権限設計、人事、実行PMOまで、企業の変革を支援します。",
+   "keep": [
+    "実行PMO"
+   ],
+   "themes": [],
+   "team_h2": "",
+   "team_lead": "",
+   "experts": [],
+   "team_notes": [],
+   "team_link": "",
+   "other_h2": "他のサービス領域 RELATED SERVICES",
+   "other": [
+    {
+     "route": "senryaku",
+     "text": "01事業戦略・M&A戦略・新規事業↗"
+    },
+    {
+     "route": "ma",
+     "text": "02M&A実行・事業再生・PMI・組織再編↗"
+    },
+    {
+     "route": "global",
+     "text": "03海外進出・JV設立支援↗"
+    },
+    {
+     "route": "kanri",
+     "text": "04事業ポートフォリオ・資本コスト経営・FP&A↗"
+    },
+    {
+     "route": "kaikei",
+     "text": "05IPO・決算・ガバナンス高度化↗"
+    },
+    {
+     "route": "service",
+     "text": "サービス一覧を見る →"
+    }
+   ],
+   "sections": [
+    "service-editorial",
+    "detail-nav",
+    "scope",
+    "other-services",
+    "contact"
+   ]
+  }
+ ],
+ "members": [
+  {
+   "id": "furukawa",
+   "partner": true,
+   "name": "古川 瑛司",
+   "en": "YOJI FURUKAWA",
+   "title": "共同代表／代表取締役／公認会計士",
+   "title_parts": [
+    "共同代表",
+    "代表取締役",
+    "公認会計士"
+   ],
+   "background": "BIG4監査法人出身（12年）",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "M&A戦略・実行支援",
+    "事業再生・再生計画策定",
+    "組織再編",
+    "IPO支援"
+   ],
+   "bio": [
+    "中小企業活性化協議会 専門家（6都府県）"
+   ],
+   "services_label": "関連するサービス",
+   "services": [
+    "senryaku",
+    "ma",
+    "kaikei"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "furukawa",
+    "data-member-expertise": "senryaku ma kaikei"
+   },
+   "photo": "member-furukawa.webp",
+   "photo_alt": "古川 瑛司"
+  },
+  {
+   "id": "kiyama",
+   "partner": true,
+   "name": "木山 雅之",
+   "en": "MASAYUKI KIYAMA",
+   "title": "共同代表／代表取締役／公認会計士",
+   "title_parts": [
+    "共同代表",
+    "代表取締役",
+    "公認会計士"
+   ],
+   "background": "BIG4監査法人出身（16年）",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "事業ポートフォリオ戦略",
+    "資本コスト経営・FP&A",
+    "M&A戦略・PMI・事業再生",
+    "決算・開示・不正調査",
+    "海外進出・JV設立支援"
+   ],
+   "bio": [
+    "中小企業活性化協議会 専門家（東京都）"
+   ],
+   "services_label": "関連するサービス",
+   "services": [
+    "senryaku",
+    "ma",
+    "global",
+    "kanri",
+    "kaikei"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "kiyama",
+    "data-member-expertise": "senryaku ma global kanri kaikei"
+   },
+   "photo": "member-kiyama.webp",
+   "photo_alt": "木山 雅之"
+  },
+  {
+   "id": "ono",
+   "partner": false,
+   "name": "小野 翔平",
+   "en": "SHOHEI ONO",
+   "title": "シニアマネージャー／公認会計士",
+   "title_parts": [
+    "シニアマネージャー",
+    "公認会計士"
+   ],
+   "background": "BIG4監査法人出身（10年）",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "投資マネジメント",
+    "M&Aアドバイザリー",
+    "事業再生・経営管理高度化"
+   ],
+   "bio": [
+    "中小企業活性化協議会 専門家（東京都）"
+   ],
+   "services_label": "関連するサービス",
+   "services": [
+    "ma",
+    "kanri"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "ono",
+    "data-member-expertise": "ma kanri"
+   },
+   "photo": "member-ono.webp",
+   "photo_alt": "小野 翔平"
+  },
+  {
+   "id": "orimo",
+   "partner": false,
+   "name": "織茂 勝利",
+   "en": "SHORI ORIMO",
+   "title": "シニアマネージャー",
+   "title_parts": [
+    "シニアマネージャー"
+   ],
+   "background": "外資系戦略ファーム出身",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "製造業・研究開発戦略",
+    "ビジネスデューデリジェンス",
+    "買収後の統合（PMI）",
+    "組織・人事改革"
+   ],
+   "bio": [
+    "完成車メーカーでAI・シミュレーションを活用した車両開発と研究開発部門の採用戦略を担当。その後、外資系戦略コンサルティングファームを経て、製造業を中心に、買収前の事業評価から買収後の統合、研究開発戦略の策定まで支援。"
+   ],
+   "services_label": "関連するサービス",
+   "services": [
+    "senryaku",
+    "ma",
+    "dx"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "orimo",
+    "data-member-expertise": "senryaku ma dx"
+   },
+   "photo": "member-orimo.webp",
+   "photo_alt": "織茂 勝利"
+  },
+  {
+   "id": "kameda",
+   "partner": false,
+   "name": "亀田 隼",
+   "en": "SHUN KAMEDA",
+   "title": "シニアマネージャー／公認会計士",
+   "title_parts": [
+    "シニアマネージャー",
+    "公認会計士"
+   ],
+   "background": "BIG4監査法人出身（10年）",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "資本コスト経営",
+    "事業ポートフォリオ戦略",
+    "財務DD・企業価値評価",
+    "PMI・IFRS・決算早期化"
+   ],
+   "bio": [],
+   "services_label": "関連するサービス",
+   "services": [
+    "ma",
+    "kanri",
+    "kaikei"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "kameda",
+    "data-member-expertise": "ma kanri kaikei"
+   },
+   "photo": "member-kameda.webp",
+   "photo_alt": "亀田 隼"
+  },
+  {
+   "id": "mutoh",
+   "partner": false,
+   "name": "武藤 航平",
+   "en": "KOHEI MUTOH",
+   "title": "マネージャー／公認会計士",
+   "title_parts": [
+    "マネージャー",
+    "公認会計士"
+   ],
+   "background": "BIG4監査法人出身（10年）",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "会計アドバイザリー",
+    "M&Aアドバイザリー",
+    "内部統制",
+    "官公庁・エネルギー・インフラ"
+   ],
+   "bio": [],
+   "services_label": "関連するサービス",
+   "services": [
+    "ma",
+    "kaikei"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "mutoh",
+    "data-member-expertise": "ma kaikei"
+   },
+   "photo": "member-mutoh.webp",
+   "photo_alt": "武藤 航平"
+  },
+  {
+   "id": "xu",
+   "partner": false,
+   "name": "徐 家駿",
+   "en": "JIAJUN XU",
+   "title": "米国公認会計士／公認内部監査人",
+   "title_parts": [
+    "米国公認会計士",
+    "公認内部監査人"
+   ],
+   "background": "BIG4監査法人出身（5年）・大手IT企業出身",
+   "quote": "",
+   "expertise_label": "専門領域",
+   "expertise": [
+    "ROIC経営",
+    "内部統制・内部監査",
+    "IPO準備",
+    "会計システム導入"
+   ],
+   "bio": [
+    "日本電気でスーパーコンピュータの技術営業と内部統制評価を経験。有限責任監査法人トーマツでは、会計監査に加え、ROIC経営の導入、IPO準備企業の内部統制整備、海外子会社の内部監査を支援。"
+   ],
+   "services_label": "関連するサービス",
+   "services": [
+    "kanri",
+    "kaikei",
+    "dx"
+   ],
+   "filters": "",
+   "attrs": {
+    "data-member-id": "xu",
+    "data-member-expertise": "kanri kaikei dx"
+   },
+   "photo": "member-xu.svg",
+   "photo_alt": "徐 家駿"
+  }
+ ],
+ "member_page": {
+  "eyebrow": "KEY MEMBERS",
+  "h1": "主要メンバー",
+  "lead": "戦略・M&A・事業再生から、経営管理・ガバナンス・海外展開まで。異なる強みを持つメンバーが連携し、課題の整理から実行・定着まで支援します。",
+  "h2": "専門性が、企業の変革を動かす OUR EXPERTISE",
+  "filter_heading": "専門領域で絞り込む7名を表示",
+  "filters": [
+   {
+    "text": "すべて",
+    "attrs": {
+     "data-expertise-filter": "all"
+    }
+   },
+   {
+    "text": "事業戦略・M&A戦略・新規事業",
+    "attrs": {
+     "data-expertise-filter": "senryaku"
+    }
+   },
+   {
+    "text": "M&A実行・事業再生・PMI・組織再編",
+    "attrs": {
+     "data-expertise-filter": "ma"
+    }
+   },
+   {
+    "text": "海外進出・JV設立支援",
+    "attrs": {
+     "data-expertise-filter": "global"
+    }
+   },
+   {
+    "text": "事業ポートフォリオ・資本コスト経営・FP&A",
+    "attrs": {
+     "data-expertise-filter": "kanri"
+    }
+   },
+   {
+    "text": "IPO・決算・ガバナンス高度化",
+    "attrs": {
+     "data-expertise-filter": "kaikei"
+    }
+   },
+   {
+    "text": "IT・DX・組織・業務改革",
+    "attrs": {
+     "data-expertise-filter": "dx"
+    }
+   }
+  ],
+  "note": "HINODE PARTNERSともに未来を照らし、持続的な価値を創造するパートナーお問い合わせ →"
+ },
+ "index_imgs": [
+  {
+   "i": 0,
+   "alt": "日の出パートナーズ株式会社 HINODE PARTNERS",
+   "file": "index-00-91767fc9.webp",
+   "cls": "",
+   "parent": "brand"
+  },
+  {
+   "i": 1,
+   "alt": "",
+   "src": "assets/media/brochure-dawn-original.webp",
+   "cls": "hero-cinema-photo"
+  },
+  {
+   "i": 2,
+   "alt": "山並みから昇る朝日",
+   "file": "index-02-9b472548.webp",
+   "cls": "",
+   "parent": "intro-split"
+  },
+  {
+   "i": 3,
+   "alt": "古川 瑛司",
+   "file": "index-03-51b155e6.webp",
+   "cls": "",
+   "parent": ""
+  },
+  {
+   "i": 4,
+   "alt": "木山 雅之",
+   "file": "index-04-42685b78.webp",
+   "cls": "",
+   "parent": ""
+  },
+  {
+   "i": 5,
+   "alt": "",
+   "src": "assets/media/services-cityscape-hd-20261015.webp",
+   "cls": ""
+  },
+  {
+   "i": 6,
+   "alt": "HINODE PARTNERS",
+   "file": "index-06-ec2fe6a1.webp",
+   "cls": "foot-logo",
+   "parent": ""
+  }
+ ],
+ "consts": {
+  "SERVICES": [
+   {
+    "number": "01",
+    "slug": "strategy",
+    "title": "事業戦略・M&A戦略・新規事業",
+    "title_lines": [
+     "事業戦略・M&A戦略",
+     "新規事業"
+    ],
+    "description": "成長戦略、M&A戦略、新規事業構想、事業計画策定、企業の持続的な成長に向けた意思決定と実行を支援します。",
+    "id": "senryaku",
+    "no": "01",
+    "titleJa": "事業戦略・M&A戦略・新規事業",
+    "titleEn": "",
+    "summary": "成長戦略、M&A戦略、新規事業構想、事業計画策定、企業の持続的な成長に向けた意思決定と実行を支援します。",
+    "scope": [],
+    "challenges": [],
+    "deliverables": []
+   },
+   {
+    "number": "02",
+    "slug": "ma-turnaround",
+    "title": "M&A実行・事業再生・PMI・組織再編",
+    "title_lines": [
+     "M&A実行・事業再生",
+     "PMI・組織再編"
+    ],
+    "description": "FA、DD、企業価値評価、ディール実行、事業再生、カーブアウト、PMI、統合・再編まで、M&Aに関するプロセスを一貫して支援します。",
+    "id": "ma",
+    "no": "02",
+    "titleJa": "M&A実行・事業再生・PMI・組織再編",
+    "titleEn": "",
+    "summary": "FA、DD、企業価値評価、ディール実行、事業再生、カーブアウト、PMI、統合・再編まで、M&Aに関するプロセスを一貫して支援します。",
+    "scope": [],
+    "challenges": [],
+    "deliverables": []
+   },
+   {
+    "number": "03",
+    "slug": "overseas-jv",
+    "title": "海外進出・JV設立支援",
+    "title_lines": [
+     "海外進出",
+     "JV設立支援"
+    ],
+    "description": "市場調査、事業構想、パートナー探索・交渉、投資・JV設計、契約、ガバナンス、実行・PMIまで、海外展開を力強くサポートします。",
+    "id": "global",
+    "no": "03",
+    "titleJa": "海外進出・JV設立支援",
+    "titleEn": "",
+    "summary": "市場調査、事業構想、パートナー探索・交渉、投資・JV設計、契約、ガバナンス、実行・PMIまで、海外展開を力強くサポートします。",
+    "scope": [],
+    "challenges": [],
+    "deliverables": []
+   },
+   {
+    "number": "04",
+    "slug": "portfolio-fpa",
+    "title": "事業ポートフォリオ・資本コスト経営・FP&A",
+    "title_lines": [
+     "事業ポートフォリオ",
+     "資本コスト経営・FP&A"
+    ],
+    "side_title_source": "事業PF・資本コスト経営 FP&A",
+    "description": "ROIC経営、事業ポートフォリオ構築、資本配分、経営計画・予算・業績管理等を通じ、企業価値向上に向けた経営の仕組みを実現します。",
+    "id": "kanri",
+    "no": "04",
+    "titleJa": "事業ポートフォリオ・資本コスト経営・FP&A",
+    "titleEn": "",
+    "summary": "ROIC経営、事業ポートフォリオ構築、資本配分、経営計画・予算・業績管理等を通じ、企業価値向上に向けた経営の仕組みを実現します。",
+    "scope": [],
+    "challenges": [],
+    "deliverables": []
+   },
+   {
+    "number": "05",
+    "slug": "ipo-governance",
+    "title": "IPO・決算・ガバナンス高度化",
+    "title_lines": [
+     "IPO・決算",
+     "ガバナンス高度化"
+    ],
+    "description": "IPO準備、決算・開示対応、内部統制、会計方針の整理、会計不正調査・フォレンジック、海外拠点対応など、企業の信頼性を高める取組みを支援します。",
+    "id": "kaikei",
+    "no": "05",
+    "titleJa": "IPO・決算・ガバナンス高度化",
+    "titleEn": "",
+    "summary": "IPO準備、決算・開示対応、内部統制、会計方針の整理、会計不正調査・フォレンジック、海外拠点対応など、企業の信頼性を高める取組みを支援します。",
+    "scope": [],
+    "challenges": [],
+    "deliverables": []
+   },
+   {
+    "number": "06",
+    "slug": "it-dx",
+    "title": "IT・DX・組織・業務改革",
+    "title_lines": [
+     "IT・DX",
+     "組織・業務改革"
+    ],
+    "description": "IT戦略、システム構想、AI・データ活用、業務改革、組織・権限設計、人事、実行PMOまで、企業の変革を支援します。",
+    "id": "dx",
+    "no": "06",
+    "titleJa": "IT・DX・組織・業務改革",
+    "titleEn": "",
+    "summary": "IT戦略、システム構想、AI・データ活用、業務改革、組織・権限設計、人事、実行PMOまで、企業の変革を支援します。",
+    "scope": [],
+    "challenges": [],
+    "deliverables": []
+   }
+  ],
+  "MEMBERS": [
+   {
+    "id": "furukawa",
+    "initial": "古",
+    "nameJa": "古川 瑛司",
+    "nameEn": "YOJI FURUKAWA",
+    "position": "共同代表／代表取締役",
+    "qualifications": [
+     "公認会計士"
+    ],
+    "role": "PROFESSIONAL",
+    "summary": "M&A戦略・実行支援、事業再生・再生計画策定、組織再編、IPO支援。",
+    "career": "中小企業活性化協議会 専門家（6都府県）",
+    "expertise": [
+     "M&A戦略・実行支援",
+     "事業再生・再生計画策定",
+     "組織再編",
+     "IPO支援"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-0-photo.webp",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "BIG4監査法人出身（12年）"
+   },
+   {
+    "id": "kiyama",
+    "initial": "木",
+    "nameJa": "木山 雅之",
+    "nameEn": "MASAYUKI KIYAMA",
+    "position": "共同代表／代表取締役",
+    "qualifications": [
+     "公認会計士"
+    ],
+    "role": "PROFESSIONAL",
+    "summary": "事業ポートフォリオ戦略、資本コスト経営・FP&A、M&A戦略・PMI・事業再生、決算・開示・不正調査、海外進出・JV設立支援。",
+    "career": "中小企業活性化協議会 専門家（東京都）",
+    "expertise": [
+     "事業ポートフォリオ戦略",
+     "資本コスト経営・FP&A",
+     "M&A戦略・PMI・事業再生",
+     "決算・開示・不正調査",
+     "海外進出・JV設立支援"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-1-photo.webp",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "BIG4監査法人出身（16年）"
+   },
+   {
+    "id": "ono",
+    "initial": "小",
+    "nameJa": "小野 翔平",
+    "nameEn": "SHOHEI ONO",
+    "position": "シニアマネージャー",
+    "qualifications": [
+     "公認会計士"
+    ],
+    "role": "PROFESSIONAL",
+    "summary": "投資マネジメント、M&Aアドバイザリー、事業再生・経営管理高度化。",
+    "career": "中小企業活性化協議会 専門家（東京都）",
+    "expertise": [
+     "投資マネジメント",
+     "M&Aアドバイザリー",
+     "事業再生・経営管理高度化"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-2-photo.webp",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "BIG4監査法人出身（10年）"
+   },
+   {
+    "id": "orimo",
+    "initial": "織",
+    "nameJa": "織茂 勝利",
+    "nameEn": "SHORI ORIMO",
+    "position": "シニアマネージャー",
+    "qualifications": [],
+    "role": "PROFESSIONAL",
+    "summary": "製造業・R&D戦略、戦略実行支援、CAE・AI活用、M&A戦略、IT・DX・組織・業務改革、人事・採用戦略。",
+    "career": "完成車メーカーでAI・シミュレーションを活用した車両開発と研究開発部門の採用戦略を担当。その後、外資系戦略コンサルティングファームを経て、製造業を中心に、買収前の事業評価から買収後の統合、研究開発戦略の策定まで支援。",
+    "expertise": [
+     "製造業・研究開発戦略",
+     "ビジネスデューデリジェンス",
+     "買収後の統合（PMI）",
+     "組織・人事改革"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-3-photo.webp",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "外資系戦略ファーム出身"
+   },
+   {
+    "id": "kameda",
+    "initial": "亀",
+    "nameJa": "亀田 隼",
+    "nameEn": "SHUN KAMEDA",
+    "position": "シニアマネージャー",
+    "qualifications": [
+     "公認会計士"
+    ],
+    "role": "PROFESSIONAL",
+    "summary": "資本コスト経営、事業ポートフォリオ戦略、財務DD・企業価値評価、PMI・IFRS・決算早期化。",
+    "career": "",
+    "expertise": [
+     "資本コスト経営",
+     "事業ポートフォリオ戦略",
+     "財務DD・企業価値評価",
+     "PMI・IFRS・決算早期化"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-4-photo.webp",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "BIG4監査法人出身（10年）"
+   },
+   {
+    "id": "mutoh",
+    "initial": "武",
+    "nameJa": "武藤 航平",
+    "nameEn": "KOHEI MUTOH",
+    "position": "マネージャー",
+    "qualifications": [
+     "公認会計士"
+    ],
+    "role": "PROFESSIONAL",
+    "summary": "会計アドバイザリー、M&Aアドバイザリー、内部統制、官公庁・エネルギー・インフラ。",
+    "career": "",
+    "expertise": [
+     "会計アドバイザリー",
+     "M&Aアドバイザリー",
+     "内部統制",
+     "官公庁・エネルギー・インフラ"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-5-photo.webp",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "BIG4監査法人出身（10年）"
+   },
+   {
+    "id": "xu",
+    "initial": "徐",
+    "nameJa": "徐 家駿",
+    "nameEn": "JIAJUN XU",
+    "position": "",
+    "qualifications": [
+     "米国公認会計士",
+     "公認内部監査人"
+    ],
+    "role": "PROFESSIONAL",
+    "summary": "ROIC経営、内部統制・内部監査、IPO準備、会計システム導入。",
+    "career": "日本電気でスーパーコンピュータの技術営業と内部統制評価を経験。有限責任監査法人トーマツでは、会計監査に加え、ROIC経営の導入、IPO準備企業の内部統制整備、海外子会社の内部監査を支援。",
+    "expertise": [
+     "ROIC経営",
+     "内部統制・内部監査",
+     "IPO準備",
+     "会計システム導入"
+    ],
+    "industries": [],
+    "photo": "FILE:const-members-6-photo.svg",
+    "photoPosition": "center center",
+    "quote": "",
+    "background": "BIG4監査法人出身（5年）・大手IT企業出身"
+   }
+  ],
+  "EXPERIENCES": [],
+  "INSIGHTS": [],
+  "COMPANY_INFO": {
+   "section_title": "会社概要",
+   "description": "日の出パートナーズは、日本企業の経営課題に向き合い、企業価値向上を支援するコンサルティングファームです。戦略立案から実行・定着まで一貫して伴走します。",
+   "name": "日の出パートナーズ株式会社",
+   "name_en": "HINODE PARTNERS, INC.",
+   "representative_title": "共同代表・代表取締役",
+   "representatives": [
+    "古川 瑛司",
+    "木山 雅之"
+   ],
+   "capital_yen": 20000000,
+   "capital_display": "20,000,000円",
+   "business": "コンサルティング事業",
+   "postal_code": "102-0073",
+   "address": "東京都千代田区九段北1-13-6",
+   "building": "千客万来九段ビル2階",
+   "email": "info@hinode.partners",
+   "website": "https://hinode.partners",
+   "source_page": 1
+  }
+ },
+ "meta": {
+  "company": {
+   "title": "会社概要｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "contact": {
+   "title": "お問い合わせ｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "dx": {
+   "title": "IT・DX・組織・業務改革｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "global": {
+   "title": "海外進出・JV設立支援｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "index": {
+   "title": "日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "kaikei": {
+   "title": "IPO・決算・ガバナンス高度化｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "kanri": {
+   "title": "事業ポートフォリオ・資本コスト経営・FP&A｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "ma-guideline": {
+   "title": "中小M&Aガイドラインに関する情報｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "ma": {
+   "title": "M&A実行・事業再生・PMI・組織再編｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "member": {
+   "title": "主要メンバー｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "privacy": {
+   "title": "プライバシーポリシー｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "saisei": {
+   "title": "事業再生｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "senryaku": {
+   "title": "事業戦略・M&A戦略・新規事業｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  },
+  "service": {
+   "title": "6つのサービス領域｜日の出パートナーズ株式会社",
+   "description": "ともに未来を照らし、持続的な価値を創造するパートナー。戦略立案から実行・定着まで、価値創造を一気通貫で支援します。"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+# 新サイトで新しく足した文言（旧サイトの本文にないもの）
+
+- 本文へ移動　〔404.html, careers/, company/ ほか〕
+- 採用情報　〔404.html, careers/, company/ ほか〕
+- メニュー　〔404.html, careers/, company/ ほか〕
+- 404　〔404.html〕
+- お探しのページは見つかりませんでした。　〔404.html〕
+- URLが変更されたか、ページが移動した可能性があります。　〔404.html〕
+- トップへ戻る　〔404.html〕
+- 会社情報　〔404.html, careers/, company/ ほか〕
+- © 日の出パートナーズ株式会社　〔404.html, careers/, company/ ほか〕
+- 日の出パートナーズ株式会社 トップへ　〔404.html, careers/, company/ ほか〕
+- メイン　〔404.html, careers/, company/ ほか〕
+- フッター　〔404.html, careers/, company/ ほか〕
+- 人を知る　〔careers/〕
+- パンくず　〔careers/, company/, contact/ ほか〕
+- 採用ページ　〔careers/〕
+- Scroll　〔/〕
+- Services　〔/〕
+- Members　〔/〕
+- 古川 瑛司共同代表／代表取締役／公認会計士BIG4監査法人出身（12年）　〔/〕
+- 木山 雅之共同代表／代表取締役／公認会計士BIG4監査法人出身（16年）　〔/〕
+- 小野 翔平シニアマネージャー／公認会計士BIG4監査法人出身（10年）　〔/〕
+- 織茂 勝利シニアマネージャー外資系戦略ファーム出身　〔/〕
+- 亀田 隼シニアマネージャー／公認会計士BIG4監査法人出身（10年）　〔/〕
+- 武藤 航平マネージャー／公認会計士BIG4監査法人出身（10年）　〔/〕
+- 徐 家駿米国公認会計士／公認内部監査人BIG4監査法人出身（5年）・大手IT企業出身　〔/〕
+- 0606　〔services/dx/〕
+- このページの内容　〔services/dx/, services/global/, services/governance/ ほか〕
+- 0306　〔services/global/〕
+- 0506　〔services/governance/〕
+- 0206　〔services/ma/〕
+- 0406　〔services/portfolio/〕
+- 0106　〔services/strategy/〕

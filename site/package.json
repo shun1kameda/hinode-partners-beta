@@ -1,0 +1,19 @@
+{
+  "name": "hinode-partners-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "images": "node tools/images.mjs",
+    "fonts": "node build.mjs --explicit-index && node tools/subset_fonts.mjs && node build.mjs --explicit-index",
+    "check": "node tools/check.mjs",
+    "preview": "node build.mjs --explicit-index"
+  },
+  "devDependencies": {
+    "@expo-google-fonts/cinzel": "^0.4.2",
+    "@expo-google-fonts/shippori-mincho": "^0.4.1",
+    "@expo-google-fonts/zen-kaku-gothic-new": "^0.4.2",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6"
+  }
+}
