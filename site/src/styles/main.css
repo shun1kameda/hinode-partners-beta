@@ -480,3 +480,11 @@ dd .cp-v2:only-child,dd .cp-v:only-child{font-size:clamp(1.1875rem,1.9vw,1.75rem
   ::view-transition-old(root),::view-transition-new(root),::view-transition-group(*){animation:none!important}
 }
 @media print{.hd,.drawer,.hero-scroll,.pb,.bigword{display:none!important}body{background:#fff;color:#000}.js [data-rv]{opacity:1!important;transform:none!important}.js [data-rv=lines] .ln-i{transform:none!important}}
+
+/* 古いブラウザ（svh 非対応）向けの代替値 */
+@supports not (height:1svh){
+  :root{--fs-display:clamp(1.875rem,min(5.6vw,10.6vh),6rem)}
+  .hero,.pb-sv .pb-f{height:100vh}
+  .ph-hero,.sd-hero{min-height:clamp(30rem,62vh,46rem)}
+  @media(max-width:700px){.hero-h{font-size:min(7.5vw,6.2vh)}}
+}
